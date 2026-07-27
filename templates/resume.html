@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Analyzer - JobConnect AI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-primary">
+
+        <div class="container">
+
+            <span class="navbar-brand">
+                🤖 AI Resume Analyzer
+            </span>
+
+            <a href="/dashboard" class="btn btn-light">
+                Dashboard
+            </a>
+
+        </div>
+
+    </nav>
+
+    <div class="container mt-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-7">
+
+                <div class="card shadow">
+
+                    <div class="card-body">
+
+                        <h2 class="text-center mb-4">
+                            Upload Your Resume
+                        </h2>
+
+                        <form action="/resume" method="POST" enctype="multipart/form-data">
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Select Resume
+                                </label>
+
+                                <input
+                                    type="file"
+                                    name="resume"
+                                    class="form-control"
+                                    accept=".pdf,.doc,.docx"
+                                    required>
+
+                            </div>
+
+                            <div class="d-grid">
+
+                                <button class="btn btn-primary">
+                                    Upload Resume
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                        <hr>
+
+                        <div class="alert alert-info mt-3">
+
+                            <h5>Features</h5>
+
+                            <ul>
+
+                                <li>Resume Score</li>
+
+                                <li>Skill Extraction</li>
+
+                                <li>Missing Skills</li>
+
+                                <li>Job Recommendation</li>
+
+                                <li>AI Suggestions</li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
